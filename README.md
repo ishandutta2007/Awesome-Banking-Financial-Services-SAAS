@@ -1,28 +1,20 @@
-# Awesome-Banking-Financial-Services-SAAS
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Banking &amp; Financial Services SaaS — Cloud-Native Core Banking, Digital Banking, Lending &amp; Open-Source Ledgers" width="100%" />
+</p>
 
-## Top Banking & Financial Services SaaS Ecosystem
+# 🏦 Awesome-Banking-Financial-Services-SAAS
 
-
+## 🌐 Top Banking & Financial Services SaaS Ecosystem
 
 <div align="center">
 
-
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Banking-Financial-Services-SAAS?style=social)](https://github.com/ishandutta2007/Awesome-Banking-Financial-Services-SAAS/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Banking-Financial-Services-SAAS?style=social)](https://github.com/ishandutta2007/Awesome-Banking-Financial-Services-SAAS/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -166,3 +158,33 @@ Below is a detailed comparison of commercial Banking & Financial Services SaaS p
 | **[Blnk](https://github.com/blnkfinance/blnk)** | [![GitHub Stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers) | 🧱 Developer-first open-source financial ledger for tracking balances, transactions, and reconciliation. | Apache-2.0 |
 | **[Moov ACH](https://github.com/moov-io/ach)** | [![GitHub Stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers) | 🏦 Go library and HTTP server for reading, writing, and validating NACHA ACH payment files. | Apache-2.0 |
 | **[Frappe Lending](https://github.com/frappe/lending)** | [![GitHub Stars](https://img.shields.io/github/stars/frappe/lending?style=social&color=white)](https://github.com/frappe/lending/stargazers) | 📋 Open-source loan origination and loan management system built on the Frappe Framework. | GPL-3.0 |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Banking-Financial-Services-SAAS&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Banking-Financial-Services-SAAS&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Banking & Financial Services SaaS**! 🙏
+
+If you found this curated directory of cloud-native core banking platforms, digital banking suites, and open-source financial ledgers helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute
+- 📢 **Share** it with your fintech, banking, and engineering network
+- ☕ **Buy me a coffee / Sponsor**: [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Feel free to open a pull request to add new **Banking & Financial Services SaaS** platforms, update pricing/valuation benchmarks, or list additional **open-source core banking & ledger** repositories.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, market capitalization, and valuation figures are provided for informational and benchmarking purposes only and are subject to change by the respective vendors.
